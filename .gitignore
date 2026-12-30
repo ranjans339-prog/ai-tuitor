@@ -1,3 +1,32 @@
 .streamlit/secrets.toml
 ai_tutor.db
 learning.db
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+
+# Temporary Word files
+~$*.docx
+
+# Generated vector database
+chroma_db/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
