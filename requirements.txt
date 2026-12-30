@@ -1,0 +1,8 @@
+ollama
+streamlit==1.49.1
+chromadb
+python-docx
+pypdf
+openpyxl
+xlrd
+pyarrow==25.0.1
